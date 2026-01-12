@@ -1,0 +1,202 @@
+/* =====================================================
+   WELCOME PAGE STYLES
+   ===================================================== */
+
+.welcome-page {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background: linear-gradient(180deg, #fdf2f8 0%, #ffffff 40%, #fce7f3 100%);
+}
+
+/* Hero Section */
+.welcome-hero {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: var(--space-6) var(--space-4);
+    text-align: center;
+}
+
+/* Logo */
+.welcome-logo {
+    margin-bottom: var(--space-4);
+    animation: scaleIn 0.6s ease-out;
+}
+
+.logo-image {
+    width: 100px;
+    height: 100px;
+    border-radius: var(--radius-2xl);
+    box-shadow: var(--shadow-xl);
+    object-fit: cover;
+}
+
+/* Badge */
+.welcome-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-2);
+    padding: var(--space-2) var(--space-4);
+    background: linear-gradient(135deg, var(--primary-500) 0%, var(--primary-600) 100%);
+    color: white;
+    font-size: var(--font-size-xs);
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    border-radius: var(--radius-full);
+    margin-bottom: var(--space-4);
+    box-shadow: 0 4px 14px rgba(236, 72, 153, 0.4);
+    animation: slideDown 0.5s ease-out;
+}
+
+.badge-icon {
+    font-size: 14px;
+}
+
+/* Title */
+.welcome-title {
+    font-size: clamp(2rem, 8vw, 2.75rem);
+    font-weight: 800;
+    line-height: 1.1;
+    color: var(--neutral-800);
+    margin-bottom: var(--space-4);
+    animation: slideUp 0.5s ease-out 0.1s both;
+}
+
+.title-highlight {
+    color: var(--primary-500);
+    position: relative;
+}
+
+.title-main {
+    display: block;
+}
+
+/* Subtitle */
+.welcome-subtitle {
+    font-size: var(--font-size-base);
+    color: var(--neutral-500);
+    max-width: 300px;
+    margin-bottom: var(--space-8);
+    animation: slideUp 0.5s ease-out 0.2s both;
+}
+
+/* Start Button */
+.start-btn {
+    min-width: 220px;
+    padding: var(--space-4) var(--space-8);
+    font-size: var(--font-size-lg);
+    animation: slideUp 0.5s ease-out 0.3s both;
+}
+
+.btn-icon-left {
+    font-size: 20px;
+    margin-right: var(--space-2);
+}
+
+.start-btn:hover {
+    transform: translateY(-3px) scale(1.02);
+}
+
+/* Features Section */
+.welcome-features {
+    padding: var(--space-6) var(--space-4);
+    background: white;
+    border-radius: var(--radius-2xl) var(--radius-2xl) 0 0;
+}
+
+.features-title {
+    font-size: var(--font-size-lg);
+    font-weight: 700;
+    color: var(--neutral-800);
+    margin-bottom: var(--space-1);
+    text-align: center;
+}
+
+.features-subtitle {
+    font-size: var(--font-size-sm);
+    color: var(--neutral-400);
+    margin-bottom: var(--space-6);
+    text-align: center;
+}
+
+.features-list {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-4);
+}
+
+.feature-item {
+    display: flex;
+    align-items: center;
+    gap: var(--space-4);
+    padding: var(--space-3);
+    background: var(--neutral-50);
+    border-radius: var(--radius-xl);
+    transition: all var(--transition-fast);
+}
+
+.feature-item:hover {
+    background: var(--primary-50);
+    transform: translateX(4px);
+}
+
+.feature-icon {
+    width: 48px;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: white;
+    border-radius: var(--radius-lg);
+    font-size: 24px;
+    box-shadow: var(--shadow-sm);
+}
+
+.feature-content h4 {
+    font-size: var(--font-size-base);
+    font-weight: 600;
+    color: var(--neutral-800);
+    margin-bottom: var(--space-1);
+}
+
+.feature-content p {
+    font-size: var(--font-size-sm);
+    color: var(--neutral-500);
+    margin: 0;
+}
+
+/* Footer */
+.welcome-footer {
+    padding: var(--space-4);
+    text-align: center;
+    background: white;
+}
+
+.welcome-footer p {
+    font-size: var(--font-size-sm);
+    color: var(--neutral-400);
+    margin: 0;
+}
+
+/* Responsive */
+@media (min-width: 768px) {
+    .logo-image {
+        width: 120px;
+        height: 120px;
+    }
+
+    .features-list {
+        flex-direction: row;
+        gap: var(--space-4);
+    }
+
+    .feature-item {
+        flex: 1;
+        flex-direction: column;
+        text-align: center;
+        padding: var(--space-4);
+    }
+}
